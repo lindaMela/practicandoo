@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(pink);
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+
+}
+
+#introduccion{
+    background-color: lightcyan;
+    
+
+}
+
